@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" type="text/css" href="css/accessibilityStyle.css">
+
+	<title>Universal Accessibility Help Centre</title>
+
+
+
+
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Skip to main content</a>
+	<header>
+		<nav aria-label="Main navigation">
+
+			<a href="index.html" class="button">Return</a>
+
+			<style>
+				.button {
+					display: inline-block;
+					padding: 10px 20px;
+					background-color: #007bff;
+					color: white;
+					text-decoration: none;
+					border-radius: 5px;
+					font-family: sans-serif;
+				}
+
+				.button:hover {
+					background-color: #0056b3;
+				}
+			</style>
+
+			<div class="logo">Accessibility Help Centre</div>
+			<ul class="nav-links">
+				<li class="accessibility-menu">
+					<details>
+						<summary aria-label="Open accessibility quick menu">♿ Accessibility Menu</summary>
+						<div class="dropdown">
+							<h3>Quick Accessibility Tools</h3> <a class="btn" href="ms-settings:easeofaccess">Open all
+								Windows Accessibility Settings</a>
+
+							<h4>Vision</h4>
+							<ul>
+								<!-- SUPPORT: Supporting Example to help with the below tasks. -->
+								<li class="menu-item">
+									<img class="ph" src="images/text-size.svg" alt="Text size icon"><span>Text
+										size</span><a class="btn" href="ms-settings:easeofaccess-display"
+										aria-label="Open Text size settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/visual-effects.svg" alt="Visual effects icon"
+										loading="lazy"><span>Visual effects</span><a class="btn"
+										href="ms-settings:easeofaccess-visualeffects"
+										aria-label="Open Visual effects settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/pointer.svg"
+										alt="Mouse pointer and touch icon" loading="lazy"><span>Mouse pointer and
+										touch</span><a class="btn" href="ms-settings:easeofaccess-mousepointer"
+										aria-label="Open Mouse pointer and touch settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+									<!-- SUPPORT: Supporting Example to help with the below tasks. -->
+									<img class="ph icon-image" src="images/text-cursor.svg" alt="Text cursor icon"
+										loading="lazy"><span>Text cursor</span><a class="btn"
+										href="ms-settings:easeofaccess-textcursor"
+										aria-label="Open Text cursor settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/magnifier.svg" alt="Magnifier icon"
+										loading="lazy"><span>Magnifier</span><a class="btn"
+										href="ms-settings:easeofaccess-magnifier"
+										aria-label="Open Magnifier settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/colour-filters.svg" alt="Colour filters icon"
+										loading="lazy"><span>Colour filters</span><a class="btn"
+										href="ms-settings:easeofaccess-colorfilter"
+										aria-label="Open Colour filters settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/screen-tint.svg" alt="Screen tint icon"
+										loading="lazy"><span>Screen tint</span><a class="btn"
+										href="ms-settings:nightlight"
+										aria-label="Open Accessibility settings to find Screen tint">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/contrast.svg" alt="Contrast themes icon"
+										loading="lazy"><span>Contrast themes</span><a class="btn"
+										href="ms-settings:easeofaccess-contrast"
+										aria-label="Open Contrast themes settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/narrator.svg" alt="Narrator icon"
+										loading="lazy"><span>Narrator</span><a class="btn"
+										href="ms-settings:easeofaccess-narrator"
+										aria-label="Open Narrator settings">Open</a>
+								</li>
+							</ul>
+
+							<h4>Hearing</h4>
+							<ul>
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/audio.svg" alt="Audio icon"
+										loading="lazy"><span>Audio</span><a class="btn"
+										href="ms-settings:easeofaccess-audio" aria-label="Open Audio settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/hearing.svg" alt="Hearing devices icon"
+										loading="lazy"><span>Hearing devices</span><a class="btn"
+										href="ms-settings:easeofaccess-audio"
+										aria-label="Open Accessibility settings to find Hearing devices">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/captions.svg" alt="Captions icon"
+										loading="lazy"><span>Captions</span><a class="btn"
+										href="ms-settings:easeofaccess-closedcaptioning"
+										aria-label="Open Captions settings">Open</a>
+								</li>
+
+							</ul>
+
+							<h4>Interaction</h4>
+							<ul>
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/speech.svg" alt="Speech icon"
+										loading="lazy"><span>Speech</span><a class="btn"
+										href="ms-settings:easeofaccess-speech"
+										aria-label="Open Speech settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/keyboard.svg" alt="Keyboard icon"
+										loading="lazy"><span>Keyboard</span><a class="btn"
+										href="ms-settings:easeofaccess-keyboard"
+										aria-label="Open Keyboard settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/pointer.svg"
+										alt="Mouse pointer and touch icon" loading="lazy"><span>Mouse</span><a
+										class="btn" href="ms-settings:easeofaccess-mouse"
+										aria-label="Open Mouse settings">Open</a>
+								</li>
+
+
+								<li class="menu-item">
+
+									<img class="ph icon-image" src="images/eye-control.svg" alt="Eye control icon"
+										loading="lazy"><span>Eye control</span><a class="btn"
+										href="ms-settings:easeofaccess-eyecontrol"
+										aria-label="Open Eye control settings">Open</a>
+								</li>
+							</ul>
+
+							<div class="theme-row">
+								<input type="checkbox" id="dark-toggle">
+								<label for="dark-toggle">Dark mode</label>
+							</div>
+						</div>
+					</details>
+				</li>
+			</ul>
+		</nav>
+	</header>
+
+	<div class="hero">
+		<h1>Universal Accessibility Help Centre</h1>
+
+		<p>This resource helps users zoom, adjust text, navigate with a keyboard and use the accessibility tools built
+			into Windows. It can be reused across different website projects, and is based on WCAG 2.2 guidance.</p>
+	</div>
+
+	<main id="main" class="container">
+		<section id="guidance" aria-labelledby="guidance-h">
+			<h2 id="guidance-h">Accessibility Guidance</h2>
+			<p class="intro">Quick ways to make any website easier to read and use.</p>
+			<div class="cards">
+
+				<article class="card">
+					<h3>Zoom In and Out</h3>
+
+					<p>Zoom in: <kbd>Ctrl</kbd> + <kbd>+</kbd> (browser zoom)</p>
+					<p>Zoom out: <kbd>Ctrl</kbd> + <kbd>−</kbd> (browser zoom)</p>
+					<p>Reset zoom: <kbd>Ctrl</kbd> + <kbd>0</kbd> (browser zoom)</p>
+					<p>On a touchscreen, pinch to zoom. Pages should stay usable at 200% zoom (WCAG 1.4.4).</p>
+				</article>
+
+				<article class="card">
+					<h3>Adjust Text Size</h3>
+					<p>Open <a href="ms-settings:easeofaccess-display">Text size in Windows Accessibility settings</a>
+						and drag the Text size slider, then select Apply.</p>
+					<p>In your browser, open Settings and search for "font size" to change the default text size.</p>
+				</article>
+
+				<article class="card">
+					<h3>Keyboard Navigation</h3>
+
+					<p><kbd>Tab</kbd> moves forward through links, buttons and form fields.</p>
+					<p><kbd>Shift</kbd> + <kbd>Tab</kbd> moves backwards.</p>
+					<p><kbd>Enter</kbd> activates links and buttons; <kbd>Space</kbd> toggles checkboxes and activates
+						buttons.</p>
+				</article>
+
+				<article class="card">
+					<h3>Screen Readers</h3>
+					<p>Windows Narrator is a built-in screen reader that reads website content aloud. Use clear
+						headings, meaningful link text, descriptive image alt text and appropriate page landmarks to
+						help users understand and navigate the website.</p>
+				</article>
+
+			</div>
+		</section>
+
+		<section id="windows-settings" aria-labelledby="ws-h">
+			<h2 id="ws-h">Windows Accessibility Settings</h2>
+			<p class="intro">All Windows 11 accessibility settings, grouped as they appear in <strong>Settings &gt;
+					Accessibility</strong>. Each button within the Accessibility Menu located in the Navigation Bar
+				opens the relevant settings directly on a Windows PC.</p>
+			<ul class="toc" aria-label="Jump to a settings category">
+				<li><a href="#vision">Vision</a></li>
+				<li><a href="#hearing">Hearing</a></li>
+				<li><a href="#interaction">Interaction</a></li>
+			</ul>
+
+			<h3 class="category" id="vision">Vision</h3>
+			<div class="settings-grid">
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/text-size.svg" alt="Text size icon" loading="lazy">
+					<h4>Text size</h4>
+					<!-- SUPPORT: Supporting Example to help with the below tasks. -->
+					<p>Adjust text size across Windows without changing display resolution. Move the slider, preview the
+						change and select Apply.</p><a class="btn" href="ms-settings:easeofaccess-display">Open Text
+						size settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/visual-effects.svg" alt="Visual effects icon" loading="lazy">
+					<h4>Visual effects</h4>
+
+					<p>Reduce or turn off animations and transparency, adjust scrollbar visibility, and change how long
+						notifications stay on screen.</p><a class="btn"
+						href="ms-settings:easeofaccess-visualeffects">Open Visual effects settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/pointer.svg" alt="Mouse pointer and touch icon"
+						loading="lazy">
+					<h4>Mouse pointer and touch</h4>
+
+					<p>Make the pointer larger, change its colour, and adjust touch indicators to make pointer and touch
+						input easier to see.</p><a class="btn" href="ms-settings:easeofaccess-mousepointer">Open Mouse
+						pointer settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/text-cursor.svg" alt="Text cursor icon" loading="lazy">
+					<h4>Text cursor</h4>
+
+					<p>Change the text-cursor thickness and enable a coloured indicator to help locate it while typing.
+					</p><a class="btn" href="ms-settings:easeofaccess-textcursor">Open Text cursor settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/magnifier.svg" alt="Magnifier icon" loading="lazy">
+					<h4>Magnifier</h4>
+
+					<p>Magnify all or part of the screen. Adjust zoom level, zoom increments and reading options.</p><a
+						class="btn" href="ms-settings:easeofaccess-magnifier">Open Magnifier settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/colour-filters.svg" alt="Colour filters icon" loading="lazy">
+					<h4>Colour filters</h4>
+
+					<p>Apply colour filters such as greyscale, inverted colours or filters designed for different
+						colour-vision needs.</p><a class="btn" href="ms-settings:easeofaccess-colorfilter">Open Colour
+						filters settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/screen-tint.svg" alt="Screen tint icon" loading="lazy">
+					<h4>Screen tint</h4>
+
+					<p>Windows Night light warms screen colours to reduce blue light at selected times. It is a display
+						comfort option, not a dedicated accessibility tint tool.</p><a class="btn"
+						href="ms-settings:nightlight">Open Accessibility settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/contrast.svg" alt="Contrast themes icon" loading="lazy">
+					<h4>Contrast themes</h4>
+
+					<p>Choose a high-contrast theme to make text and interface elements easier to distinguish, then
+						customise and apply it.</p><a class="btn" href="ms-settings:easeofaccess-contrast">Open Contrast
+						themes settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/narrator.svg" alt="Narrator icon" loading="lazy">
+					<h4>Narrator</h4>
+
+					<p>Configure the built-in screen reader, including voice, verbosity, keyboard behaviour and braille
+						options.</p><a class="btn" href="ms-settings:easeofaccess-narrator">Open Narrator settings</a>
+				</article>
+			</div>
+
+			<h3 class="category" id="hearing">Hearing</h3>
+
+			<div class="settings-grid">
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/audio.svg" alt="Audio icon" loading="lazy">
+					<h4>Audio</h4>
+
+					<p>Enable mono audio and choose visual alerts instead of sound notifications.</p><a class="btn"
+						href="ms-settings:easeofaccess-audio">Open Audio settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/hearing.svg" alt="Hearing devices icon" loading="lazy">
+					<h4>Hearing devices</h4>
+
+					<p>Windows supports compatible hearing devices and accessibility audio features. Available options
+						depend on your device.</p><a class="btn" href="ms-settings:easeofaccess-audio">Open
+						Accessibility settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/captions.svg" alt="Captions icon" loading="lazy">
+					<h4>Captions</h4>
+
+					<p>Customise caption appearance such as colour, size, background and transparency. Live captions can
+						display spoken audio as text.</p><a class="btn"
+						href="ms-settings:easeofaccess-closedcaptioning">Open Captions settings</a>
+				</article>
+
+			</div>
+
+			<h3 class="category" id="interaction">Interaction</h3>
+			<div class="settings-grid">
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/speech.svg" alt="Speech icon" loading="lazy">
+					<h4>Speech</h4>
+
+					<p>Set up Voice access to control the PC and dictate text using speech. Voice typing is also
+						available in text fields.</p><a class="btn" href="ms-settings:easeofaccess-speech">Open Speech
+						settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/keyboard.svg" alt="Keyboard icon" loading="lazy">
+					<h4>Keyboard</h4>
+
+					<p>Configure Sticky Keys, Filter Keys, Toggle Keys and the on-screen keyboard to make typing and
+						keyboard use more accessible.</p><a class="btn" href="ms-settings:easeofaccess-keyboard">Open
+						Keyboard settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/pointer.svg" alt="Mouse pointer and touch icon"
+						loading="lazy">
+					<h4>Mouse</h4>
+
+					<p>Use Mouse Keys to control the pointer with the numeric keypad and adjust related pointer options.
+					</p><a class="btn" href="ms-settings:easeofaccess-mouse">Open Mouse settings</a>
+				</article>
+
+
+				<article class="setting-card">
+					<img class="ph icon-image" src="images/eye-control.svg" alt="Eye control icon" loading="lazy">
+					<h4>Eye control</h4>
+
+					<p>If compatible eye-tracking hardware is installed, configure eye control to operate the computer
+						and use an on-screen keyboard.</p><a class="btn" href="ms-settings:easeofaccess-eyecontrol">Open
+						Eye control settings</a>
+				</article>
+
+			</div>
+		</section>
+
+		<section id="built-in-tools" aria-labelledby="bt-h">
+			<h2 id="bt-h">Built-in Windows Accessibility Apps</h2>
+			<p class="intro">These system apps can be found by searching in the Start menu.</p>
+			<div class="settings-grid">
+
+				<article class="tool-card">
+					<img class="ph icon-image" src="images/magnifier.svg" alt="Magnifier icon" loading="lazy">
+					<h4>Magnifier</h4>
+
+					<p>Zoom in on any part of the screen. Shortcut: <kbd>Win</kbd> + <kbd>+</kbd>.</p>
+				</article>
+
+
+				<article class="tool-card">
+					<img class="ph icon-image" src="images/captions.svg" alt="Captions icon" loading="lazy">
+					<h4>Live captions</h4>
+
+					<p>Real-time captions for audio. Shortcut: <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd>.</p>
+				</article>
+
+
+				<article class="tool-card">
+					<img class="ph icon-image" src="images/keyboard.svg" alt="Keyboard icon" loading="lazy">
+					<h4>On-Screen Keyboard</h4>
+
+					<p>Type by clicking or touching keys. Shortcut: <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>O</kbd>.</p>
+				</article>
+
+
+				<article class="tool-card">
+					<img class="ph icon-image" src="images/narrator.svg" alt="Narrator icon" loading="lazy">
+					<h4>Narrator</h4>
+
+					<p>Reads text and describes the screen. Shortcut: <kbd>Ctrl</kbd> + <kbd>Win</kbd> +
+						<kbd>Enter</kbd>.
+					</p>
+				</article>
+
+
+				<article class="tool-card">
+					<img class="ph icon-image" src="images/voice-access.svg" alt="Voice access icon" loading="lazy">
+					<h4>Voice access</h4>
+					<p>Control Windows and dictate text using your voice.</p>
+				</article>
+
+			</div>
+		</section>
+
+		<section id="shortcuts" aria-labelledby="sc-h">
+			<h2 id="sc-h">Accessibility Keyboard Shortcuts</h2>
+			<div class="table-scroll" role="region" aria-label="Accessibility keyboard shortcuts" tabindex="0">
+				<div class="table-wrap" role="region" aria-label="Accessibility keyboard shortcuts table" tabindex="0">
+					<table>
+						<caption>Common accessibility shortcuts for browsers and Windows</caption>
+						<thead>
+							<tr>
+								<th scope="col">Function</th>
+								<th scope="col">Shortcut</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row">Zoom in</th>
+
+								<td><kbd>Ctrl</kbd> + <kbd>+</kbd> (browser)</td>
+							</tr>
+							<tr>
+								<th scope="row">Zoom out</th>
+
+								<td><kbd>Ctrl</kbd> + <kbd>−</kbd> (browser)</td>
+							</tr>
+							<tr>
+								<th scope="row">Reset zoom</th>
+
+								<td><kbd>Ctrl</kbd> + <kbd>0</kbd> (browser)</td>
+							</tr>
+							<tr>
+								<th scope="row">Accessibility settings</th>
+
+								<td><kbd>Win</kbd> + <kbd>U</kbd></td>
+							</tr>
+							<tr>
+								<th scope="row">Windows settings</th>
+
+								<td><kbd>Win</kbd> + <kbd>I</kbd></td>
+							</tr>
+							<tr>
+								<th scope="row">Magnifier</th>
+
+								<td><kbd>Win</kbd> + <kbd>+</kbd></td>
+							</tr>
+							<tr>
+								<th scope="row">Narrator</th>
+
+								<td><kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Enter</kbd></td>
+							</tr>
+							<tr>
+								<th scope="row">Live captions</th>
+
+								<td><kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd></td>
+							</tr>
+							<tr>
+								<th scope="row">On-screen keyboard</th>
+
+								<td><kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>O</kbd></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+		</section>
+
+		<section id="legislation" aria-labelledby="leg-h">
+			<h2 id="leg-h">Accessibility Legislation and Guidelines</h2>
+			<div class="cards">
+
+				<article class="card">
+					<h3>Equality Act 2010</h3>
+
+					<p>The Equality Act 2010 protects disabled people from discrimination and requires service providers
+						to consider reasonable adjustments. For websites, this can mean removing barriers and offering
+						accessible ways to use information and services.</p>
+				</article>
+
+				<article class="card">
+					<h3>Public Sector Bodies (Websites and Mobile Applications) Accessibility Regulations 2018</h3>
+
+					<p>Public sector websites and apps must meet accessibility requirements, including WCAG 2.2 AA, and
+						publish an accessibility statement describing accessibility and known issues. The statement
+						should be kept up to date.</p>
+				</article>
+
+				<article class="card">
+					<h3>WCAG 2.2</h3>
+
+					<p>WCAG 2.2 is a set of web accessibility guidelines organised around four principles:
+						<strong>Perceivable</strong> (users can sense content), <strong>Operable</strong> (they can
+						navigate and use controls), <strong>Understandable</strong> (content and operation are clear),
+						and <strong>Robust</strong> (content works with assistive technologies and different browsers).
+					</p>
+				</article>
+
+			</div>
+			<p class="source-note">Sources: <a
+					href="https://www.gov.uk/guidance/understanding-accessibility-requirements-for-public-sector-bodies"
+					target="_blank" rel="noopener noreferrer">GOV.UK accessibility requirements</a> · <a
+					href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2</a> · <a
+					href="https://www.gov.uk/guidance/equality-act-2010-guidance" target="_blank"
+					rel="noopener noreferrer">Equality Act guidance</a>.</p>
+		</section>
+
+		<section id="support" aria-labelledby="sup-h">
+			<h2 id="sup-h">Further Support and Guidance</h2>
+			<div class="cards">
+
+				<article class="card">
+					<h3>W3C Accessibility</h3>
+					<p>Official web accessibility standards and guidance.</p><a href="https://www.w3.org/WAI/"
+						target="_blank" rel="noopener noreferrer">Visit W3C Web Accessibility Initiative (opens in a new
+						tab)</a>
+				</article>
+
+				<article class="card">
+					<h3>Microsoft Accessibility</h3>
+					<p>Accessibility support and documentation for Windows and Microsoft products.</p><a
+						href="https://www.microsoft.com/accessibility" target="_blank" rel="noopener noreferrer">Visit
+						Microsoft Accessibility (opens in a new tab)</a>
+				</article>
+
+				<article class="card">
+					<h3>GOV.UK Accessibility</h3>
+					<p>UK accessibility guidance and requirements for public sector sites.</p><a
+						href="https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps"
+						target="_blank" rel="noopener noreferrer">Visit GOV.UK accessibility requirements (opens in a
+						new tab)</a>
+				</article>
+
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>Universal Accessibility Help Centre • Windows 11 Accessibility Guide</p>
+	</footer>
+
+</body>
+
+</html>
